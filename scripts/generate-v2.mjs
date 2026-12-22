@@ -59,7 +59,8 @@ for (const [id, core] of plan.cores.entries()) {
     rows.push({
       hash, lt, core: id, block: Number(block.masterchain.id.split(",").pop().slice(0, -1)),
       fee: Number(totalFeesNano), gas: Number(gasUsed), event, instruction,
-      port: input?.message.sourcePort ?? null, duplicate: input?.destination === report.duplicate.repeatedTransaction,
+      port: input?.message.sourcePort ?? null, value: input?.message.value ?? null,
+      duplicate: input?.destination === report.duplicate.repeatedTransaction,
       state: state.stateHash, pc: state.pc, acc: state.accumulator, halted: state.status === 3,
     });
   }
