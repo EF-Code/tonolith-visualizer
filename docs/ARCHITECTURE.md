@@ -1,5 +1,13 @@
 # Architecture
 
+The default route `/` displays the [V2 two-core carry](../README.md#refreshing-v2).
+Its 28 transactions are ordered by logical time. The replay reads
+`data/carry-testnet.json` and shows the low result and received carry on
+the chips. Receipt details show the selected core's actual accumulator and
+state hash. Verification runs during snapshot generation.
+
+## V1 architecture at `/v1`
+
 The visualizer is a static Vite application with four layers:
 
 1. `data/` stores the reviewed historical TON testnet snapshot.

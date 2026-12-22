@@ -1,5 +1,13 @@
 # Product scope
 
+The default route `/` displays the [V2 two-core carry](../README.md#refreshing-v2).
+Its 28 transactions are ordered by logical time. The replay reads
+`data/carry-testnet.json` and shows the low result and received carry on
+the chips. Receipt details show the selected core's actual accumulator and
+state hash. Verification runs during snapshot generation.
+
+## V1 scope at `/v1`
+
 Tonolith Visualizer is a browser-based laboratory for observing the Tonolith v1
 reference machine. It makes deterministic execution legible without changing
 the contract, emulator, ROM, or state-commitment rules.

@@ -1,5 +1,13 @@
 # Testnet read model
 
+The default route `/` displays the [V2 two-core carry](../README.md#refreshing-v2).
+Its 28 transactions are ordered by logical time. The replay reads
+`data/carry-testnet.json` and shows the low result and received carry on
+the chips. Receipt details show the selected core's actual accumulator and
+state hash. Verification runs during snapshot generation.
+
+## V1 snapshot at `/v1`
+
 The visualizer ships a read-only historical snapshot of the earlier Tonolith
 Fibonacci run. The snapshot is stored in `data/fibonacci-testnet.json` and is
 rendered by the default `TESTNET RUN` mode. It includes:
