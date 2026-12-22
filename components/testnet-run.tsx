@@ -98,7 +98,7 @@ export function TestnetRunLab({ onModeChange }: { onModeChange: (mode: Visualize
   return (
     <main className="shell">
       <header className="topbar">
-        <a className="brand" href="#top" aria-label="Tonolith Visualizer home">
+        <a className="brand" href="/" aria-label="Tonolith V2 replay">
           <span className="brand-mark" aria-hidden="true"><span /></span>
           <span>TONOLITH <em>VISUALIZER</em></span>
         </a>
@@ -106,7 +106,7 @@ export function TestnetRunLab({ onModeChange }: { onModeChange: (mode: Visualize
           <span className="network-dot" />
           <button className="mode-button mode-button-active" type="button" aria-pressed="true">TESTNET RUN</button>
           <button className="mode-button" type="button" aria-pressed="false" onClick={() => onModeChange("local")}>LOCAL EMULATOR</button>
-          <span className="version">ISA v1</span>
+          <a className="return-v2" href="/">V2 Replay</a>
         </div>
       </header>
 

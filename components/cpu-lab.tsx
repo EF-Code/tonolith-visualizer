@@ -1,4 +1,5 @@
 "use client";
+import "../app/globals.css";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
@@ -124,7 +125,7 @@ function LocalCpuLab({ onModeChange }: { onModeChange: (mode: VisualizerMode) =>
   return (
     <main className="shell">
       <header className="topbar">
-        <a className="brand" href="#top" aria-label="Tonolith Visualizer home">
+        <a className="brand" href="/" aria-label="Tonolith V2 replay">
           <span className="brand-mark" aria-hidden="true"><span /></span>
           <span>TONOLITH <em>VISUALIZER</em></span>
         </a>
@@ -132,7 +133,7 @@ function LocalCpuLab({ onModeChange }: { onModeChange: (mode: VisualizerMode) =>
           <span className="network-dot" />
           <button className="mode-button mode-button-active" type="button" aria-pressed="true">LOCAL EMULATOR</button>
           <button className="mode-button" type="button" aria-pressed="false" onClick={() => onModeChange("testnet")}>TESTNET RUN</button>
-          <span className="version">ISA v1</span>
+          <a className="return-v2" href="/">V2 Replay</a>
         </div>
       </header>
 

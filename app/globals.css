@@ -260,3 +260,10 @@ h1 span { color: var(--orange); }
     transition-duration: 0.01ms !important;
   }
 }
+
+.return-v2 { color: var(--blue); text-decoration: none; white-space: nowrap; }
+.return-v2:hover { text-decoration: underline; }
+@media (max-width: 640px) {
+  .topbar { flex-wrap: wrap; padding: 16px 0; gap: 18px; }
+  .topbar-meta { width: 100%; justify-content: space-between; letter-spacing: .03em; }
+}

@@ -1,5 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "pnpm build",
+  "rewrites": [{ "source": "/v1", "destination": "/index.html" }],
   "outputDirectory": "dist"
 }
